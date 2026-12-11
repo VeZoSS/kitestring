@@ -10,7 +10,7 @@ Some evidence tables are wide. If a table or diagram is difficult to navigate, t
 
 ## Report a barrier
 
-[Open an accessibility issue](https://github.com/rozhrr2/kitestring/issues/new?title=Accessibility%3A%20). Tell us which page or command you used, what you were trying to do, and where you got stuck. For example, “I could reach the film with my keyboard, but I couldn't find its text version.” Your browser, terminal, or assistive technology can help us check the same path if you want to share it. A short description is enough.
+[Open an accessibility issue](https://github.com/VeZoSS/kitestring/issues/new?title=Accessibility%3A%20). Tell us which page or command you used, what you were trying to do, and where you got stuck. For example, “I could reach the film with my keyboard, but I couldn't find its text version.” Your browser, terminal, or assistive technology can help us check the same path if you want to share it. A short description is enough.
 
 ## When contributing
 

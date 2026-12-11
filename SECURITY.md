@@ -1,6 +1,6 @@
 # Security policy
 
-[Report a vulnerability privately on GitHub](https://github.com/rozhrr2/kitestring/security/advisories/new). Use this form for a suspected security problem in Kitestring, including its installers and replay kit. Keep the details out of public issues and pull requests while the report is being reviewed.
+[Report a vulnerability privately on GitHub](https://github.com/VeZoSS/kitestring/security/advisories/new). Use this form for a suspected security problem in Kitestring, including its installers and replay kit. Keep the details out of public issues and pull requests while the report is being reviewed.
 
 ## What to include
 
@@ -12,4 +12,4 @@ Keep credentials, real instruction files, private conversations, and replay `pri
 
 ## Follow-up
 
-Maintainers use the private report to ask questions, check the affected versions, and coordinate a fix and disclosure with the reporter. If you simply need help running a command, [open a regular issue](https://github.com/rozhrr2/kitestring/issues/new).
+Maintainers use the private report to ask questions, check the affected versions, and coordinate a fix and disclosure with the reporter. If you simply need help running a command, [open a regular issue](https://github.com/VeZoSS/kitestring/issues/new).

@@ -48,4 +48,4 @@ For an existing trial, run `python3 kit/replay.py pack ../trial` offline. It can
 
 ### Share your result
 
-Keep the trial folder private. Once you have matched the ranks and scores to each wording, remove private details from your title, summary and any quotes. Ties and results that favour another wording are welcome. [Share a public replay report](https://github.com/rozhrr2/kitestring/issues/new?template=replay.yml).
+Keep the trial folder private. Once you have matched the ranks and scores to each wording, remove private details from your title, summary and any quotes. Ties and results that favour another wording are welcome. [Share a public replay report](https://github.com/VeZoSS/kitestring/issues/new?template=replay.yml).

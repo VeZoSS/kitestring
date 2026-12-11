@@ -5,7 +5,7 @@
 ## Share a replay
 
 1. Run the [replay kit](docs/replay-kit.md) on a request you really made.
-2. Remove private details from the title, request summary and quotes. The issue will be public. [Share your result with the replay form](https://github.com/rozhrr2/kitestring/issues/new?template=replay.yml).
+2. Remove private details from the title, request summary and quotes. The issue will be public. [Share your result with the replay form](https://github.com/VeZoSS/kitestring/issues/new?template=replay.yml).
 3. If you prefer a pull request, add a folder under `examples/`, laid out like [the plant shop demo](examples/plant-shop-newsletter/). You can use this outline for a pull request or a blank issue.
 
 ```markdown

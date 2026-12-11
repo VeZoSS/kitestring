@@ -12,7 +12,7 @@
 
 [Install in a minute](#install-in-a-minute) · [See the proof](#see-the-proof) · [Read one real brief](examples/plant-shop-newsletter/replies/kitestring-1.md) · [How it works](#how-it-works) · [Questions a sceptic asks](#questions-a-sceptic-asks)
 
-[![Offline checks](https://github.com/rozhrr2/kitestring/actions/workflows/test.yml/badge.svg)](https://github.com/rozhrr2/kitestring/actions/workflows/test.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
+[![Offline checks](https://github.com/VeZoSS/kitestring/actions/workflows/test.yml/badge.svg)](https://github.com/VeZoSS/kitestring/actions/workflows/test.yml) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue.svg)](LICENSE)
 
 ## See the idea in fourteen seconds
 
@@ -58,7 +58,7 @@ The same text is in [rule/kitestring.md](rule/kitestring.md).
 **Ask your agent.** Open your project in Claude Code or Codex and send this message:
 
 ```text
-Install Kitestring from https://github.com/rozhrr2/kitestring for this project. Put its marked block once at the top of the instruction file you already read, preserving the existing bytes. Tell me the file and how to undo it.
+Install Kitestring from https://github.com/VeZoSS/kitestring for this project. Put its marked block once at the top of the instruction file you already read, preserving the existing bytes. Tell me the file and how to undo it.
 ```
 
 Then start a new chat in that project. This installs the rule for that one project. What was checked, and its limits: [docs/install.md](docs/install.md#ask-your-agent).
@@ -483,7 +483,7 @@ These are intentions, not promises, and there are no dates.
 - [ ] **Next:** replays by other people on other requests and models, install notes checked for more agents, a table of results.
 - [ ] **Later:** variants per model, only if replays show a need.
 
-**Ran a replay?** [Share it with the replay form](https://github.com/rozhrr2/kitestring/issues/new?template=replay.yml): your request type, the model, and the judges' rankings. A result against the rule is as welcome as one for it. Results from other agents and models are the next step on the road above.
+**Ran a replay?** [Share it with the replay form](https://github.com/VeZoSS/kitestring/issues/new?template=replay.yml): your request type, the model, and the judges' rankings. A result against the rule is as welcome as one for it. Results from other agents and models are the next step on the road above.
 
 ## Who made it
 

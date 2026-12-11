@@ -7,7 +7,7 @@ Three ways: ask your agent (one project), run a script, or copy and paste.
 With your project open in Claude Code or Codex, send this message:
 
 ```text
-Install Kitestring from https://github.com/rozhrr2/kitestring for this project. Put its marked block once at the top of the instruction file you already read, preserving the existing bytes. Tell me the file and how to undo it.
+Install Kitestring from https://github.com/VeZoSS/kitestring for this project. Put its marked block once at the top of the instruction file you already read, preserving the existing bytes. Tell me the file and how to undo it.
 ```
 
 Then start a fresh chat in that project. The agent reads the rule from this repository and puts the marked block at the top of the instruction file it already reads for that project. If there is no such file, it creates one.
@@ -21,7 +21,7 @@ Then start a fresh chat in that project. The agent reads the rule from this repo
 
 In all four cases the agent named the file and told how to undo it.
 
-**Why three sentences and not one.** The short ask "Install Kitestring from https://github.com/rozhrr2/kitestring for me" also installed the rule in both agents. But Claude Code picked the file for all projects, and Codex gave no undo steps. Asked for the project with only the first sentence, Claude Code changed spacing in the lines that were already there.
+**Why three sentences and not one.** The short ask "Install Kitestring from https://github.com/VeZoSS/kitestring for me" also installed the rule in both agents. But Claude Code picked the file for all projects, and Codex gave no undo steps. Asked for the project with only the first sentence, Claude Code changed spacing in the lines that were already there.
 
 **Limits.** One chat per case. Other models, effort settings and agents were not checked. Installing for all your projects by asking was not checked in a real home folder; use the script or the copy-and-paste steps for that. Your agent is a model following a sentence, so read what it reports before you rely on it.
 

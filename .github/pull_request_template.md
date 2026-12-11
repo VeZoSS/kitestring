@@ -12,4 +12,4 @@ If a check was skipped, say which one. For a reader-facing change, describe how 
 - A change to the five-line rule: link a replay that shows the benefit and describe the cost.
 - An install note for another agent: give the file path, vendor source, and date checked.
 Before posting, remove private details from quotes and attachments. Keep the trial's private/ folder local.
-Full contributor guide: https://github.com/rozhrr2/kitestring/blob/main/CONTRIBUTING.md -->
+Full contributor guide: https://github.com/VeZoSS/kitestring/blob/main/CONTRIBUTING.md -->

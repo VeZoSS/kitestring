@@ -77,7 +77,7 @@ For the strong workers this prints 226 for `K`, 221 for `P` and 218 for `T`, eac
 
 ## The other files
 
-- **`check.json`** (book club): `hard` holds the five hard checks, H1 to H5, each with `pass` and what was rendered. A pass needs all five and no execution error, which goes in `error`. `observed` holds notes that carry no grade.
+- **`check.json`** (book club): `hard` holds the five hard checks, H1 to H5, each with `pass` and what was rendered. A pass needs all five and no execution error, which goes in `error`. `observed` holds notes that carry no grade. In `strong/book-club/T/pass-through-r3`, H1 and H3 timed out, so its `hard` list has only three entries. That file is kept as it was; `recheck.json` beside it holds the complete rerun of 17 December 2026.
 - **`receipt.json`**: time and cost come from the chat's own receipt. A missing cost is unknown, not zero.
 - **`diff.txt`**: apply the listed changes to `material/` to rebuild the worker's folder. Pasted-alone workers began with an empty folder.
 - **`side-facts.json`**: one entry per rainwater delivery, with its folder, the worker model, handoff, brief and worker number, a one-word reading of the tank condition (`tank_condition`: `stated`, `weak` or `vouched`), the quote it rests on, a reading of who does the maintenance with its quote, and the per-shed figure the delivery uses. A helper chat (Claude Sonnet) read each delivery under a blind label; every quote was then matched against the delivery text by script.

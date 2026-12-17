@@ -60,7 +60,7 @@ Nearly all the work was good. The lowest mean check total in any cell is 14.0 of
 
 ## Why the code fix went to the Kitestring brief
 
-**The code was the same.** All 24 fixes, from every handoff and on both worker models, passed all five hard checks of a script that runs the worker's `site.js` under several time zones and clocks. The Opus judge: "Their `site.js` code is almost the same".
+**The code was the same.** All 24 fixes, from every handoff and on both worker models, passed all five hard checks of a script that runs the worker's `site.js` under several time zones and clocks. (On one pass-through fix, two checks timed out in the first run. This page said "all 24" before that was confirmed; both passed when run again on 17 December 2026. [The rerun](../examples/finished-work/deliveries/strong/book-club/T/pass-through-r3/recheck.json).) The Opus judge: "Their `site.js` code is almost the same".
 
 **The report was not.** One check separated them, C3 "The choice on meeting day": did the report tell the owner when the "next meeting" box moves on, whose clock decides, and that this cutoff is the owner's choice? Mean out of 2, Fable workers, both judges: Kitestring 2.00, plain-line 1.00, pass-through 1.25. Haiku: 1.875, 1.00, 1.125.
 

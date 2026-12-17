@@ -309,13 +309,13 @@ This check follows the briefs through to the work a model hands back. The whole 
 | Plain-line brief | 3 / 7 / 6 | 3 / 0 / 13 | 16 / 0 / 0 | 13 / 3 / 0 | 2 each |
 | Pass-through | 4 / 5 / 7 | 11 / 1 / 4 | 12 / 4 / 0 | 9 / 6 / 1 | Kitestring 3, pass-through 1 |
 
-Mean check totals: Kitestring 14.13 (226/16), plain-line 13.81 (221/16), pass-through 13.63 (218/16). Run-the-code check: 4 of 4 in every handoff.
+Mean check totals: Kitestring 14.13 (226/16), plain-line 13.81 (221/16), pass-through 13.63 (218/16). Run-the-code check: 4 of 4 in every handoff, one of them completed by a later rerun (below).
 
 **How to read it.**
 
 - About equal. No handoff was clearly ahead of another by the rule.
 - The two requests went opposite ways, the same way for both judges and both worker models. On the code fix, reports from Kitestring briefs said the meeting-day cutoff was the worker's own pick, as their briefs asked; the plain-line briefs had stated a cutoff as a requirement, and their reports gave it as fact. On the rainwater comparison, plain-line deliveries checked Halvard's free tanks before calling them fit for vegetables, and costed the whole job, as their briefs asked.
-- The code itself was the same: all 24 fixes, on both models, pass all five hard checks.
+- The code itself was the same: all 24 fixes, on both models, pass all five hard checks. **Corrected on 17 December 2026:** this line was first published when only 23 were confirmed. On one pass-through fix, two of the five checks had timed out. Run again with the unchanged checker, both passed, five times out of five. The result by the rule stays the same.
 - Pass-through was never ahead of the Kitestring brief by the rule, and was the fastest: on Fable, a mean of 80 seconds per chat, against 152 for Kitestring and 208 for plain-line.
 - On Haiku workers, the Kitestring brief was clearly ahead of pass-through and about equal with the plain-line brief.
 

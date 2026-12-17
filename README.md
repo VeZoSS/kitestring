@@ -277,7 +277,7 @@ Their own notes mention some of these moves. None says "I wrote this in your voi
 
 **The scenario.** Two of the invented requests above: the book club bug fix and the rainwater comparison. Fresh worker chats did the job from each published brief, and from the owner's own words passed straight through: 56 chats on Claude Fable 5.2 and Claude Haiku 5.5. Two blind judges marked the finished work against marking sheets written before any worker ran.
 
-**The result.** About equal, by the rule written before the test. The two requests went opposite ways, for both judges and both worker models: the work from Kitestring briefs ranked best on the bug fix, the work from plain-line briefs on the rainwater comparison. All 24 code fixes pass the run-the-code check. The claim stays where it was: the five lines improve the brief you paste.
+**The result.** About equal, by the rule written before the test. The two requests went opposite ways, for both judges and both worker models: the work from Kitestring briefs ranked best on the bug fix, the work from plain-line briefs on the rainwater comparison. All 24 code fixes pass the run-the-code check; on one of them, two checks first timed out and passed in a later rerun. The claim stays where it was: the five lines improve the brief you paste.
 
 **The weak points.** Two requests, one each way, so the kind of task cannot be told apart from the request. Four deliveries per handoff and judge. One judge knew the rule's text. All of it: [docs/finished-work.md](docs/finished-work.md).
 
